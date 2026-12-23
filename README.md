@@ -6,3 +6,12 @@ THis is a simple project made using html, css and js. It explains what and how b
 # Try it out
 
 I hosted it on vercel. You don't have clone it and run it locally. You can try it out by clicking [here](https://explorable1.vercel.app/).
+
+## Look at it
+
+![alt text](image.png)
+
+
+## AI declaration
+
+I used AI to generate some css for me. I understand the code it wrote and even refined some to make it beter. Mostly uses to style the explantion and progress bar.
