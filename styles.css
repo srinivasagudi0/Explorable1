@@ -59,6 +59,7 @@ h2 {
     margin-top: 1.25rem;
     border-radius: 999px;
     background: #7d9d74;
+    margin-bottom: 0;
 }
 
 @media (max-width: 600px) {
@@ -82,4 +83,6 @@ h2 {
     margin-top: 0.6rem;
     color: #777;
     font-size: 0.9rem;
+    margin: 0;
 }
+
