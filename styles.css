@@ -178,3 +178,12 @@ h4 {
 #feedback {
     color:red;
 }
+
+.Explanation h2 {
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.Explanation p {
+    margin-bottom: 10px;
+}
