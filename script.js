@@ -77,3 +77,54 @@ function makeGuess() {
     }
     updateStats();
 }
+
+
+// Suggest the middle number
+function suggestMidpoint() {
+    if (gameOver) return;
+
+    let midpoint = Math.floor((minimum + maximum) / 2);
+    guessInput.value = midpoint;
+}
+
+
+function endGame() {
+    gameOver = true;
+    guessButton.disabled = true;
+    midpointButton.disabled = true;
+    guessInput.disabled = true;
+}
+
+// Restart the game
+function restartGame() {
+    secretNumber = Math.floor(Math.random() * 1000) + 1;
+
+    guessesLeft = 10;
+    minimum = 1;
+    maximum = 1000;
+    gameOver = false;
+
+    guessInput.value = 500;
+    feedback.textContent = "The number is waiting!";
+
+    guessButton.disabled = false;
+    midpointButton.disabled = false;
+    guessInput.disabled = false;
+
+    updateStats();
+}
+
+// Button events
+guessButton.addEventListener("click", makeGuess);
+midpointButton.addEventListener("click", suggestMidpoint);
+restartButton.addEventListener("click", restartGame);
+
+// Allow guessing by pressing Enter
+guessInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        event.preventDefault();
+        makeGuess();
+    }
+});
+
+updateStats();
