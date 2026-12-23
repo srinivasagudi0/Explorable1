@@ -13,6 +13,7 @@ const midpointButton = document.getElementById("sm");
 const restartButton = document.getElementById("restart");
 const progressBar = document.querySelector(".progress-bar");
 
+
 function updateStats() {
     let possibilities = maximum - minimum + 1;
     let eliminated = ((1000 - possibilities) / 1000) * 100;
@@ -34,4 +35,45 @@ function updateStats() {
         #dddddd ${end}%,
         #dddddd 100%
     )`;
+}
+
+// Check the player's guess
+function makeGuess() {
+    if (gameOver) return;
+
+    let guess = Number(guessInput.value);
+
+    // Validate the guess
+    if (!Number.isInteger(guess) || guess < minimum || guess > maximum) {
+        feedback.textContent =
+            `Enter a whole number between ${minimum} and ${maximum}.`;
+        return;
+    }
+
+    guessesLeft--;
+
+    if (guess === secretNumber) {
+        feedback.textContent =
+            `Correct! You found ${secretNumber} in ${10 - guessesLeft} guesses!`;
+
+        minimum = guess;
+        maximum = guess;
+
+        endGame();
+
+    } else if (guess < secretNumber) {
+        minimum = guess + 1;
+        feedback.textContent = "Too low! Try a higher number.";
+
+    } else {
+        maximum = guess - 1;
+        feedback.textContent = "Too high! Try a lower number.";
+    }
+    if (guessesLeft === 0 && !gameOver) {
+        feedback.textContent =
+            `Game over! The secret number was ${secretNumber}.`;
+
+        endGame();
+    }
+    updateStats();
 }
