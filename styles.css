@@ -17,3 +17,23 @@ h1 {
     line-height: 0.95;
     color: red;
 }
+
+p { 
+    margin: 0 0 3rem;
+    opacity: 50%;
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    color:blue;
+
+}
+
+#stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 980px;
+}
+
+#stats > div:not(.progress-wrap) {
+    padding-top: 1.1rem;
+    border-top: 1px solid #c8c9c0;
+}
