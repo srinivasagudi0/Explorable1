@@ -42,25 +42,48 @@
         </div>
     </div>
    
-    <div class="Explanation">
-    <h2>Binary Search</h2>
+   <div class="Explanation">
+    <h2>How does Binary Search work?</h2>
+
     <p>
-        What you just experienced is a <i>technique</i> called Binary Search.
-        Instead of guessing every number one by one, you can guess
-        the middle number and eliminate half of the remaining
-        possibilities each time.
+        What you just experienced is an algorithm called
+        <strong>Binary Search.</strong> Instead of guessing every
+        number individually, it eliminates roughly half of the
+        remaining possibilities with each midpoint guess.
     </p>
+
+    <h3>How does it happen?</h3>
+
+    <ol>
+        <li>Start with <strong>1,000 numbers.</strong></li>
+        <li>Guess the middle number.</li>
+        <li>Eliminate the impossible numbers.</li>
+        <li>Repeat until you find the secret number.</li>
+    </ol>
+
+    <h3>The Mathematics</h3>
+
+    <p>1000 → 500 → 250 → 125 → 62 → ... → 1</p>
+
+    <h2>2<sup>10</sup> = 1024</h2>
+
     <p>
-        Starting with 1,000 numbers, you can reduce the possibilities
-        to 500, then 250, then 125, and so on. By repeating this
-        process, you can find any number between 1 and 1,000
-        in a maximum of 10 guesses.
+        This is why you can find any number between 1 and 1,000
+        in <mark>just 10 guesses!</mark>
     </p>
+
+    <h3>Why is it useful?</h3>
+
     <p>
-        Computers use Binary Search to find information efficiently
-        in sorted data, saving time and reducing unnecessary work.
+        Computers use binary search to find information
+        quickly and efficiently in sorted data.
     </p>
-    <h3>Don't search harder. Search smarter.</h3>
+
+    <hr>
+
+    <blockquote>
+        <strong><em>Don't search harder. Search smarter.</em></strong>
+    </blockquote>
     </div>
     <script src="script.js"></script>
 </body>
