@@ -4,5 +4,22 @@
 </head>
 <body>
     <h1>Ten Guesses for 1 in 1000 numbers!</h1>
+    <p>I have hidden a number between 1 and 1000. Can you find it before you run out of guesses?</p>
+    <div id="stats">
+    <div id="guesses">
+        <span>Guesses Left</span>
+        <h2 id="guesses-left">10</h2>
+    </div>
+    <div id="possibilites">
+        <span>Possible Numbers</span>
+        <h2 id="possibilities-left">1000</h2>
+    </div>
+    <div id="eliminated">
+        <span>Eliminated Numbers</span>
+        <h2 id="eliminated-left">0%</h2>
+    </div>
+    <progress id="progress-bar" value="0" max="1000"></progress>
+    </div>
 </body>
 </html>
+
