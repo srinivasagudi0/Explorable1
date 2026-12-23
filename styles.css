@@ -4,6 +4,9 @@
 
 button {
     cursor: pointer;
+    background-color: transparent;
+    border: 1px solid gray;
+
 }
 
 body {
@@ -170,4 +173,8 @@ h4 {
 
 #guess-button:hover {
     background-color: rgba(0, 128, 0, 0.9);
+}
+
+#feedback {
+    color:red;
 }
